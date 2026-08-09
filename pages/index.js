@@ -104,43 +104,62 @@ export default function Home({timelines, experiences, contacts, skills, skillIco
                     />
                     <div className="mx-auto max-w-7xl px-6 py-32 sm:py-40 lg:px-8">
                         <div
-                            className="mx-auto max-w-2xl lg:mx-0 lg:grid lg:max-w-none lg:grid-cols-2 lg:gap-x-16 lg:gap-y-6 xl:grid-cols-1 xl:grid-rows-1 xl:gap-x-8">
+                            className="mx-auto max-w-2xl lg:mx-0 lg:grid lg:max-w-none lg:grid-cols-2 lg:gap-x-16 lg:gap-y-6 xl:grid-cols-1 xl:grid-rows-1 xl:gap-x-8"
+                        >
                             <h1 className="max-w-2xl text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl lg:col-span-2 xl:col-auto">
                                 John Cosio
                             </h1>
+                
                             <div className="mt-6 max-w-xl lg:mt-0 xl:col-end-1 xl:row-start-1">
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    Full Stack Developer with over 13 years of experience in web development.
+                                    Independent Software Consultant.
                                 </p>
+                
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    Projects ranging from creating new applications and maintenance of legacy applications.
+                                    I help businesses and startups build custom software,
+                                    AI-powered applications, and SaaS products.
                                 </p>
+                
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    I try to understand the most efficient approach based on given resources and
-                                    constraints to
-                                    provide quantifiable value in terms of profits and statistics.
+                                    With over 15 years of experience, I enjoy turning ideas
+                                    into working software — from internal business systems
+                                    to customer-facing products.
                                 </p>
+                
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    Making it simple. No need for fancy tech buzzwords.
+                                    I try to find the simplest approach that fits the
+                                    problem, resources, and constraints.
                                 </p>
+                
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
+                                    No need for fancy buzzwords.
+                                    <br />
                                     Let me know how I can help.
                                 </p>
+                
                                 <div className="mx-auto max-w-7xl pb-8">
                                     <div
-                                        className="mt-16 border-t border-gray-900/10 pt-8 sm:mt-20 md:flex md:items-center md:justify-between lg:mt-16">
+                                        className="mt-16 border-t border-gray-900/10 pt-8 sm:mt-20 md:flex md:items-center md:justify-between lg:mt-16"
+                                    >
                                         <div className="flex space-x-6 md:order-2">
                                             {contacts.map((item) => (
-                                                <a key={item.name} href={item.href}
-                                                   className="text-gray-400 hover:text-gray-500">
+                                                <a
+                                                    key={item.name}
+                                                    href={item.href}
+                                                    className="text-gray-400 hover:text-gray-500"
+                                                >
                                                     <span className="sr-only">{item.name}</span>
-                                                    {React.createElement(icons[item.icon], {className: "h-6 w-6"})}
+                                                    {React.createElement(
+                                                        icons[item.icon],
+                                                        { className: "h-6 w-6" }
+                                                    )}
                                                 </a>
                                             ))}
                                         </div>
                                     </div>
                                 </div>
                             </div>
+                
                             <img
                                 src="/images/photo.png"
                                 alt="John Cosio"
@@ -148,131 +167,226 @@ export default function Home({timelines, experiences, contacts, skills, skillIco
                             />
                         </div>
                     </div>
-                    <div className="absolute inset-x-0 bottom-0 -z-10 h-24 bg-gradient-to-t from-white sm:h-32"/>
+                
+                    <div className="absolute inset-x-0 bottom-0 -z-10 h-24 bg-gradient-to-t from-white sm:h-32" />
                 </div>
 
                 {/* Timeline section */}
                 <div className="mx-auto -mt-8 max-w-7xl px-6 lg:px-8">
                     <h2 className="text-3xl my-12 font-bold tracking-tight text-gray-900 sm:text-4xl">
-                        How the years went by:
+                        The Journey So Far
                     </h2>
+                
                     <div
-                        className="mx-auto grid max-w-2xl grid-cols-1 gap-8 overflow-hidden lg:mx-0 lg:max-w-none lg:grid-cols-3">
+                        className="mx-auto grid max-w-2xl grid-cols-1 gap-8 overflow-hidden lg:mx-0 lg:max-w-none lg:grid-cols-3"
+                    >
                         {timelines.map((item) => (
                             <div key={item.id}>
                                 <time
                                     dateTime={item.dateTime}
                                     className="flex items-center text-sm font-semibold leading-6 text-indigo-600"
                                 >
-                                    <svg viewBox="0 0 4 4" className="mr-4 h-1 w-1 flex-none" aria-hidden="true">
-                                        <circle cx={2} cy={2} r={2} fill="currentColor"/>
+                                    <svg
+                                        viewBox="0 0 4 4"
+                                        className="mr-4 h-1 w-1 flex-none"
+                                        aria-hidden="true"
+                                    >
+                                        <circle
+                                            cx={2}
+                                            cy={2}
+                                            r={2}
+                                            fill="currentColor"
+                                        />
                                     </svg>
+                
                                     {item.date}
+                
                                     <div
                                         className="absolute -ml-2 h-px w-screen -translate-x-full bg-gray-900/10 sm:-ml-4 lg:static lg:ml-8 lg:-mr-6 lg:w-auto lg:flex-auto lg:translate-x-0"
                                         aria-hidden="true"
                                     />
                                 </time>
-                                <p className="mt-6 text-lg font-semibold leading-8 tracking-tight text-gray-900">{item.name}</p>
-                                <p className="mt-1 text-base leading-7 text-gray-600">{item.description}</p>
+                
+                                <p className="mt-6 text-lg font-semibold leading-8 tracking-tight text-gray-900">
+                                    {item.name}
+                                </p>
+                
+                                <p className="mt-1 text-base leading-7 text-gray-600">
+                                    {item.description}
+                                </p>
                             </div>
                         ))}
                     </div>
                 </div>
-
-                {/* Logo cloud */}
-                <div className="mx-auto mt-32 max-w-7xl sm:mt-40 sm:px-6 lg:px-8">
-                    <div
-                        className="relative isolate overflow-hidden bg-gray-900 px-6 py-24 text-center shadow-2xl sm:rounded-3xl sm:px-16">
-                        <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight text-white sm:text-4xl">
-                            Technical Skills
-                        </h2>
-                        <p className="mx-auto my-6 max-w-3xl text-lg leading-8 text-gray-300">
-                            The table below answers in checks the common question to "rate yourself on a scale of 1 to 5".
-                        </p>
-                        <Skills skills={skills}/>
-
-                        {/* List logos */}
-                        <div
-                            className="mx-auto mt-20 grid max-w-lg grid-cols-4 items-center gap-x-8 gap-y-12 sm:max-w-xl sm:grid-cols-6 sm:gap-x-10 sm:gap-y-14 lg:max-w-4xl lg:grid-cols-12">
-                            {skillIcons.map((item) => (
-                                <img
-                                key={item.id}
-                                className="col-span-2 max-h-12 w-full object-contain sm:col-start-auto lg:col-span-1"
-                                src={item.src}
-                                alt={item.alt}
-                                width="12"
-                                height="12"
-                                />
-                            ))}
+                
+                {/* What I Build */}
+                <div className="mx-auto mt-24 max-w-7xl px-6 lg:px-8">
+                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                        What I Build
+                    </h2>
+                
+                    <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-600">
+                        I help businesses turn ideas, manual processes, and recurring
+                        problems into practical software.
+                    </p>
+                
+                    <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+                        <div>
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                AI-Powered Applications
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                AI assistants, conversational applications, customer support,
+                                lead handling, and workflows that connect AI with real business
+                                processes.
+                            </p>
                         </div>
-                        <svg
-                            viewBox="0 0 1404 767"
-                            className="absolute -top-24 right-0 -z-10 w-[87.75rem] transform-gpu blur-3xl"
-                            aria-hidden="true"
-                        >
-                            <path
-                                fill="url(#2cc9a831-91be-4f6b-a472-ee8b830c76f5)"
-                                fillOpacity=".25"
-                                d="m320.322 489.353-208.101-63.479L.829 766.92l319.493-277.567 374.785 114.326C630.42 488.216 572.913 273.941 860.374 340.544c359.326 83.254 407.216 309.974 508.406 95.017 80.95-171.966.55-341.344-49.77-404.537l-278.72 296.659L883.28.27 320.322 489.353Z"
-                            />
-                            <defs>
-                                <linearGradient
-                                    id="2cc9a831-91be-4f6b-a472-ee8b830c76f5"
-                                    x1="1530.54"
-                                    x2="-123.297"
-                                    y1="389.692"
-                                    y2="484.042"
-                                    gradientUnits="userSpaceOnUse"
-                                >
-                                    <stop stopColor="#4F46E5"/>
-                                    <stop offset={1} stopColor="#80CAFF"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
+                
+                        <div>
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                Custom Business Systems
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Internal tools, CRM, recruitment, booking, dashboards, and
+                                other systems built around how a business actually works.
+                            </p>
+                        </div>
+                
+                        <div>
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                SaaS Products
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Customer-facing web applications, subscription products,
+                                portals, and MVPs built from idea to working product.
+                            </p>
+                        </div>
+                
+                        <div>
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                Process Automation
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Connecting existing tools and APIs, removing repetitive work,
+                                and simplifying workflows that currently rely on manual steps.
+                            </p>
+                        </div>
+                
+                        <div>
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                Modern Web Applications
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Practical web applications using modern frameworks and
+                                infrastructure, with an emphasis on maintainability and
+                                keeping things as simple as they need to be.
+                            </p>
+                        </div>
                     </div>
                 </div>
 
-                {/* Content section */}
-                <div className="mx-auto my-32 max-w-7xl px-6 sm:mt-40 lg:px-8">
-                    <h2 className="text-center text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                        Experience
+                {/* Things I've Built */}
+                <div className="mx-auto mt-24 max-w-7xl px-6 lg:px-8">
+                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                        Things I've Built
                     </h2>
-
-                    <div className="mx-auto mt-12 max-w-2xl sm:mt-18 sm:px-6 lg:px-8">
-                        <Experience experiences={experiences}/>
-
+                
+                    <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                ReplyToChat
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                AI-powered customer conversations for WhatsApp and Messenger,
+                                including sales assistance, lead handling, and booking workflows.
+                            </p>
+                        </div>
+                
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                Qard Codes
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                SaaS platform for digital business cards, QR codes, custom
+                                landing pages, and customer-facing profiles.
+                            </p>
+                        </div>
+                
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                Insurance CRM
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Internal business systems covering leads, recruitment,
+                                dashboards, training, documents, and AI-assisted workflows.
+                            </p>
+                        </div>
+                
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                AI Receptionist
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Conversational appointment booking through WhatsApp,
+                                connecting AI conversations with real booking and business
+                                workflows.
+                            </p>
+                        </div>
+                
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
+                                TigaEvents
+                            </h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">
+                                Event registration and live voting platform designed for
+                                reunions and community events.
+                            </p>
+                        </div>
                     </div>
                 </div>
 
                 {/* Call to Action */}
                 <div className="bg-gray-100">
                     <div
-                        className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:flex lg:items-center lg:justify-between lg:px-8">
+                        className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:flex lg:items-center lg:justify-between lg:px-8"
+                    >
                         <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                            Contact me
-                            <br/>
+                            Let's build something together.
+                            <br />
                             <div className="mt-4 flex space-x-6 md:order-2">
                                 {contacts.map((item) => (
-                                    <a key={item.name} href={item.href}
-                                       className="text-gray-400 hover:text-gray-500">
+                                    <a
+                                        key={item.name}
+                                        href={item.href}
+                                        className="text-gray-400 hover:text-gray-500"
+                                    >
                                         <span className="sr-only">{item.name}</span>
-                                        {React.createElement(icons[item.icon], {className: "h-6 w-6"})}
+                                        {React.createElement(
+                                            icons[item.icon],
+                                            { className: "h-6 w-6" }
+                                        )}
                                     </a>
                                 ))}
                             </div>
                         </h2>
+                
                         <div className="mt-10 flex items-center gap-x-6 lg:mt-0 lg:flex-shrink-0">
-                            <a href="https://projects.jcos.io/"
-                               className="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+                            <a
+                                href="https://projects.jcos.io/"
+                                className="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                            >
                                 View projects
                             </a>
-                            <a href="https://jcos.io/" className="text-sm font-semibold leading-6 text-gray-900">About me <span
-                                aria-hidden="true">→</span></a>
+                
+                            <a
+                                href="https://jcos.io/"
+                                className="text-sm font-semibold leading-6 text-gray-900"
+                            >
+                                About me <span aria-hidden="true">→</span>
+                            </a>
                         </div>
                     </div>
                 </div>
-
 
             </main>
         </div>
