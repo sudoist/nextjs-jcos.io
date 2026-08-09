@@ -4,17 +4,17 @@ const contacts = [
     {
         name: "LinkedIn",
         href: "https://www.linkedin.com/in/johncosio",
-        icon: "linkedin",
+        icon: "LinkedIn",
     },
     {
         name: "GitHub",
         href: "https://github.com/sudoist",
-        icon: "github",
+        icon: "GitHub",
     },
     {
         name: "Email",
         href: "mailto:mail@jcos.io",
-        icon: "mail",
+        icon: "Email",
     },
 ];
 
