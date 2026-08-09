@@ -3,48 +3,160 @@ import React from "react";
 import Skills from '../components/skills';
 import Experience from "../components/experience";
 
-export async function getStaticProps() {
-    // Call the fetch method and passing
-    const fetchTimelines = await fetch( process.env.API_HOST + '/cv/timelines');
+const contacts = [
+    {
+        name: "LinkedIn",
+        href: "https://www.linkedin.com/in/johncosio",
+        icon: "linkedin",
+    },
+    {
+        name: "GitHub",
+        href: "https://github.com/sudoist",
+        icon: "github",
+    },
+    {
+        name: "Email",
+        href: "mailto:mail@jcos.io",
+        icon: "mail",
+    },
+];
 
-    // Parse the JSON
-    const timelines = await fetchTimelines.json();
+const timelines = [
+    {
+        id: 1,
+        date: "2010",
+        dateTime: "2010",
+        name: "Started in software development",
+        description: "Began my professional career building enterprise web applications.",
+    },
+    {
+        id: 2,
+        date: "2014",
+        dateTime: "2014",
+        name: "Started freelancing",
+        description: "Began working directly with businesses on websites and custom software.",
+    },
+    {
+        id: 3,
+        date: "2017",
+        dateTime: "2017",
+        name: "Enterprise web development",
+        description: "Worked on web applications for international clients, including Walt Disney Parks and Resorts.",
+    },
+    {
+        id: 4,
+        date: "2022",
+        dateTime: "2022",
+        name: "Singapore",
+        description: "Joined the Housing & Development Board as a Java Developer.",
+    },
+    {
+        id: 5,
+        date: "2025",
+        dateTime: "2025",
+        name: "Independent Software Consultant",
+        description: "Returned to independent consulting and continued building custom software, AI applications, and SaaS products.",
+    },
+];
 
-    // Call the fetch method and passing
-    const fetchExperiences = await fetch(process.env.API_HOST + '/cv/experiences');
-
-    // Parse the JSON
-    const experiences = await fetchExperiences.json();
-
-    // Call the fetch method and passing
-    const fetchContacts = await fetch(process.env.API_HOST + '/cv/contacts');
-
-    // Parse the JSON
-    const contacts = await fetchContacts.json();
-
-    // Call the fetch method and passing
-    const fetchSkills = await fetch(process.env.API_HOST + '/cv/skills');
-
-    // Parse the JSON
-    const skills = await fetchSkills.json();
-
-    // Call the fetch method and passing
-    const fetchSkillIcons = await fetch(process.env.API_HOST + '/cv/skills/icons');
-
-    // Parse the JSON
-    const skillIcons = await fetchSkillIcons.json();
-
-    // Finally we return the results
-    return {
-        props: {
-            timelines: timelines.data,
-            experiences: experiences.data,
-            contacts: contacts.data,
-            skills: skills.data,
-            skillIcons: skillIcons.data,
-        },
-    };
-}
+const experiences = [
+    {
+        id: 1,
+        date: "May 2025 - Present",
+        name: "Independent Software Consultant",
+        company: "Tigasoft I.T. Solutions · Self-employed",
+        description:
+            "Business process improvement and software consulting. Building custom software, AI-powered applications, internal business systems, and SaaS products.",
+    },
+    {
+        id: 2,
+        date: "Aug 2024 - May 2025",
+        name: "Full Stack Developer | Web Developer",
+        company: "Freelance Web Development · Full-time",
+        description:
+            "Built and maintained custom web applications and business systems for clients.",
+    },
+    {
+        id: 3,
+        date: "Nov 2022 - Aug 2024",
+        name: "Java Developer",
+        company: "Housing & Development Board · Full-time",
+        description:
+            "Developed and maintained enterprise Java applications for Singapore's public housing agency.",
+    },
+    {
+        id: 4,
+        date: "May 2021 - Nov 2022",
+        name: "Full Stack Developer",
+        company: "My Biz Niche · Full-time",
+        description:
+            "Built custom web applications and business systems for clients.",
+    },
+    {
+        id: 5,
+        date: "Dec 2020 - May 2021",
+        name: "Front End Web Developer",
+        company: "Skill Success",
+        description:
+            "Worked on frontend web development and application interfaces.",
+    },
+    {
+        id: 6,
+        date: "Jun 2020 - Nov 2020",
+        name: "Frontend Web Developer Lead",
+        company: "Asticom Technology Inc.",
+        description:
+            "Led frontend web development and worked on modern web applications.",
+    },
+    {
+        id: 7,
+        date: "Feb 2020 - May 2020",
+        name: "Full Stack Developer | Web Developer",
+        company: "Freelance Web Development · Freelance",
+        description:
+            "Built modern web applications from scratch using Java, PHP, MySQL, and JavaScript, while integrating DevOps into the development workflow.",
+    },
+    {
+        id: 8,
+        date: "Jan 2019 - Feb 2020",
+        name: "Full Stack Developer",
+        company: "MicroSourcing · Winled Oy Ltd.",
+        description:
+            "Worked on full stack web application development for an international client.",
+    },
+    {
+        id: 9,
+        date: "Jun 2017 - Dec 2018",
+        name: "Front End Web Developer",
+        company: "RCG Global Services · Walt Disney Parks and Resorts",
+        description:
+            "Developed web applications using Java, PHP, Angular, and Polymer.",
+    },
+    {
+        id: 10,
+        date: "Nov 2014 - Mar 2017",
+        name: "Freelance Web Developer",
+        company: "Freelance",
+        description:
+            "Built and maintained websites and web applications, including WordPress customization, hosting, domains, content management, and site administration.",
+    },
+    {
+        id: 11,
+        date: "Feb 2012 - Nov 2014",
+        name: "Senior Software Engineer",
+        company: "Philippine National Bank",
+        description:
+            "Developed JSP and PHP web applications and worked as a team leader.",
+    },
+    {
+        id: 12,
+        date: "Jul 2010 - Feb 2012",
+        name: "Junior Software Engineer",
+        company: "Allied Banking Corporation",
+        description:
+            "Developed JSP and PHP web applications.",
+    },
+];
 
 const icons = {
     GitHub: () => (
@@ -76,7 +188,7 @@ const icons = {
     ),
 };
 
-export default function Home({timelines, experiences, contacts, skills, skillIcons}) {
+export default function Home() {
     return (
         <div className="bg-white">
             {/* Header */}
