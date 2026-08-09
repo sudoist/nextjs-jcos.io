@@ -329,7 +329,7 @@ export default function Home() {
                 </div>
                 
                 {/* What I Build */}
-                <div className="mx-auto mt-24 max-w-7xl px-6 lg:px-8">
+                <div className="mx-auto mt-28 max-w-7xl px-6 lg:px-8">
                     <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                         What I Build
                     </h2>
@@ -395,7 +395,7 @@ export default function Home() {
                 </div>
 
                 {/* Things I've Built */}
-                <div className="mx-auto mt-24 max-w-7xl px-6 lg:px-8">
+                <div className="mx-auto mt-24 mb-24 max-w-7xl px-6 lg:px-8">
                     <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                         Things I've Built
                     </h2>
