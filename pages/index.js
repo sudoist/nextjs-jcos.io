@@ -216,6 +216,8 @@ const icons = {
 
 export default function Home() {
     return (
+    <div>
+    
 	    <Head>
 	    <title>John Cosio — Independent Software Consultant</title>
 	    <meta
@@ -535,6 +537,8 @@ export default function Home() {
                 </div>
 
             </main>
+        </div>
+        
         </div>
     )
 }
