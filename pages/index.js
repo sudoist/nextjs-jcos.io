@@ -1,4 +1,5 @@
 import React from "react";
+import Head from "next/head";
 
 const contacts = [
     {
@@ -215,6 +216,14 @@ const icons = {
 
 export default function Home() {
     return (
+	    <Head>
+	    <title>John Cosio — Independent Software Consultant</title>
+	    <meta
+		name="description"
+		content="Personal website of John Cosio, Independent Software Consultant helping businesses build custom software, AI applications, and SaaS products."
+	    />
+	</Head>
+    
         <div className="bg-white">
             {/* Header */}
             <header className="absolute inset-x-0 top-0 z-50">
