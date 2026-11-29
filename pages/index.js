@@ -81,7 +81,7 @@ const timelines = [
         date: "2025",
         dateTime: "2025",
         name: "Started as an Independent Software Consultant",
-        description: "Focused on custom software, AI applications, and SaaS products through Tigasoft.",
+        description: "Founded Tigasoft Solutions to deliver custom business applications, automation and AI integrations.",
     },
 ];
 
@@ -92,7 +92,7 @@ const experiences = [
         name: "Independent Software Consultant",
         company: "Tigasoft I.T. Solutions · Self-employed",
         description:
-            "Business process improvement and software consulting. Building custom software, AI-powered applications, internal business systems, and SaaS products.",
+            "Business process improvement and software consulting. Building custom software, AI-powered applications, internal business systems, and digital products.",
     },
     {
         id: 2,
@@ -219,10 +219,10 @@ export default function Home() {
     <div>
     
 	    <Head>
-	    <title>John Cosio — Independent Software Consultant</title>
+	    <title>John Cosio — Independent Software Consultant & Founder of Tigasoft Solutions</title>
 	    <meta
 		name="description"
-		content="Personal website of John Cosio, Independent Software Consultant helping businesses build custom software, AI applications, and SaaS products."
+		content="Independent software consultant and founder of Tigasoft Solutions, with professional experience since 2010 across business applications, automation, AI and digital platforms."
 	    />
 	</Head>
     
@@ -260,18 +260,15 @@ export default function Home() {
                 
                             <div className="mt-6 max-w-xl lg:mt-0 xl:col-end-1 xl:row-start-1">
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    Independent Software Consultant.
+                                    Independent Software Consultant &amp; Founder of Tigasoft Solutions.
                                 </p>
                 
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    I help businesses and startups build custom software,
-                                    AI-powered applications, and SaaS products.
+                                    I began my career in banking in 2010 before expanding into corporate engagements, independent consulting and international software development.
                                 </p>
                 
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
-                                    With over 15 years of experience, I enjoy turning ideas
-                                    into working software — from internal business systems
-                                    to customer-facing products.
+                                    Today, I operate <a href="https://tigasoft.dev/" className="text-indigo-600 underline">Tigasoft Solutions</a>, focusing on custom business applications, automation, AI integrations, websites and e-commerce.
                                 </p>
                 
                                 <p className="text-lg leading-8 text-gray-600 mb-5">
@@ -367,6 +364,21 @@ export default function Home() {
                     </div>
                 </div>
                 
+                <div className="mx-auto mt-28 max-w-7xl px-6 lg:px-8">
+                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Industry Experience</h2>
+                    <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-600">Experience accumulated since 2010 through employment, consulting and independent projects, not exclusively Tigasoft client engagements.</p>
+                    <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
+                        <div><h3 className="text-xl font-semibold text-gray-900">Banking and finance</h3><p className="mt-3 text-base leading-7 text-gray-600">ATM-related systems, employee incentives and internal operations.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Logistics, transportation and ports</h3><p className="mt-3 text-base leading-7 text-gray-600">Booking, waybills, delivery integrations and automated workforce rostering.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">HR, payroll and education</h3><p className="mt-3 text-base leading-7 text-gray-600">Payroll middleware, employee 201 files, payslips, documents and learning platforms.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Retail, food and beverage, fashion and lifestyle</h3><p className="mt-3 text-base leading-7 text-gray-600">Product websites, online stores, home décor and personal brands.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Fine art, publishing and media</h3><p className="mt-3 text-base leading-7 text-gray-600">Legacy application maintenance, digital newspapers, editorial workflows, advertising and content platforms.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Tourism, hospitality and lighting</h3><p className="mt-3 text-base leading-7 text-gray-600">International customer-facing platforms, CRM and business management.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Government, insurance and nonprofit</h3><p className="mt-3 text-base leading-7 text-gray-600">Public housing enterprise applications, recruitment, agent management, training and outreach.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Sports, digital ventures and AI</h3><p className="mt-3 text-base leading-7 text-gray-600">Event registration, player rotation, digital products and AI communication; healthcare booking is in development.</p></div>
+                    </div>
+                </div>
+
                 {/* What I Build */}
                 <div className="mx-auto mt-28 max-w-7xl px-6 lg:px-8">
                     <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -402,7 +414,7 @@ export default function Home() {
                 
                         <div>
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                SaaS Products
+                                Digital Products and MVPs
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
                                 Customer-facing web applications, subscription products,
@@ -422,10 +434,10 @@ export default function Home() {
                 
                         <div>
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                Modern Web Applications
+                                Websites, E-commerce and Web Applications
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                Practical web applications using modern frameworks and
+                                Websites, online stores and practical web applications using
                                 infrastructure, with an emphasis on maintainability and
                                 keeping things as simple as they need to be.
                             </p>
@@ -433,7 +445,7 @@ export default function Home() {
                     </div>
                 </div>
 
-                {/* Things I've Built */}
+                {/* Personal Projects and Creative Ventures */}
                 <div className="mx-auto mt-24 mb-24 max-w-7xl px-6 lg:px-8">
                     <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                         Things I've Built
@@ -442,27 +454,25 @@ export default function Home() {
                     <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-2">
                         <div className="rounded-2xl border border-gray-200 p-8">
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                ReplyToChat
+                                <a className="text-indigo-600 underline" href="https://replyto.chat/">ReplyToChat</a>
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                AI-powered customer conversations for WhatsApp and Messenger,
-                                including sales assistance, lead handling, and booking workflows.
+                                Managed AI-powered customer communication through Messenger and WhatsApp, with tailored business workflows rather than a self-service multi-tenant SaaS.
                             </p>
                         </div>
                 
                         <div className="rounded-2xl border border-gray-200 p-8">
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                Qard Codes
+                                <a className="text-indigo-600 underline" href="https://qard.codes/">Qard Codes</a>
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                SaaS platform for digital business cards, QR codes, custom
-                                landing pages, and customer-facing profiles.
+                                Free digital business cards, shareable profiles, QR codes and contact downloads.
                             </p>
                         </div>
                 
                         <div className="rounded-2xl border border-gray-200 p-8">
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                Insurance CRM
+                                Insurance CRM (business application experience)
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
                                 Internal business systems covering leads, recruitment,
@@ -472,23 +482,37 @@ export default function Home() {
                 
                         <div className="rounded-2xl border border-gray-200 p-8">
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                AI Receptionist
+                                AI Receptionist (in development)
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                Conversational appointment booking through WhatsApp,
-                                connecting AI conversations with real booking and business
-                                workflows.
+                                Appointment booking through WhatsApp, connecting AI conversations with business workflows. Ongoing development.
                             </p>
                         </div>
                 
                         <div className="rounded-2xl border border-gray-200 p-8">
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                TigaEvents
+                                <a className="text-indigo-600 underline" href="https://tigaevents.com/">TigaEvents</a>
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
                                 Event registration and live voting platform designed for
                                 reunions and community events.
                             </p>
+                        </div>
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900"><a className="text-indigo-600 underline" href="https://kyu.tigaevents.com/">TigaKyu</a></h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">Queue and player rotation management for recreational sports.</p>
+                        </div>
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900"><a className="text-indigo-600 underline" href="https://fueltracker.ph/">FuelTracker PH</a></h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">Philippine fuel price monitoring and historical information.</p>
+                        </div>
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900"><a className="text-indigo-600 underline" href="https://sungoals.com.ph/">Sun Goals</a></h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">A mobile-first feeding tracker for families and caregivers.</p>
+                        </div>
+                        <div className="rounded-2xl border border-gray-200 p-8">
+                            <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900"><a className="text-indigo-600 underline" href="https://itsmorepun.com/">It's More Pun</a></h3>
+                            <p className="mt-3 text-base leading-7 text-gray-600">A collection of terrible puns, some of which you can wear. An independent creative publishing venture exploring visual wordplay, AI-assisted illustration, brand development and potential merchandise designs.</p>
                         </div>
                     </div>
                 </div>
