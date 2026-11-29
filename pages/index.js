@@ -375,7 +375,7 @@ export default function Home() {
                         <div><h3 className="text-xl font-semibold text-gray-900">Fine art, publishing and media</h3><p className="mt-3 text-base leading-7 text-gray-600">Legacy application maintenance, digital newspapers, editorial workflows, advertising and content platforms.</p></div>
                         <div><h3 className="text-xl font-semibold text-gray-900">Tourism, hospitality and lighting</h3><p className="mt-3 text-base leading-7 text-gray-600">International customer-facing platforms, CRM and business management.</p></div>
                         <div><h3 className="text-xl font-semibold text-gray-900">Government, insurance and nonprofit</h3><p className="mt-3 text-base leading-7 text-gray-600">Public housing enterprise applications, recruitment, agent management, training and outreach.</p></div>
-                        <div><h3 className="text-xl font-semibold text-gray-900">Sports, digital ventures and AI</h3><p className="mt-3 text-base leading-7 text-gray-600">Event registration, player rotation, digital products and AI communication; healthcare booking is in development.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Sports, digital ventures and AI</h3><p className="mt-3 text-base leading-7 text-gray-600">Event registration, player rotation, digital products and AI communication; healthcare experience includes clinic appointment booking.</p></div>
                     </div>
                 </div>
 
@@ -482,10 +482,10 @@ export default function Home() {
                 
                         <div className="rounded-2xl border border-gray-200 p-8">
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                AI Receptionist (in development)
+                                AI Receptionist — ReplyToChat Implementation
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                Appointment booking through WhatsApp, connecting AI conversations with business workflows. Ongoing development.
+                                Conversational appointment booking through WhatsApp, connecting AI-powered customer communication with clinic scheduling and business workflows.
                             </p>
                         </div>
                 
