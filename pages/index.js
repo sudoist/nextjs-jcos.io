@@ -375,6 +375,7 @@ export default function Home() {
                         <div><h3 className="text-xl font-semibold text-gray-900">Fine art, publishing and media</h3><p className="mt-3 text-base leading-7 text-gray-600">Legacy application maintenance, digital newspapers, editorial workflows, advertising and content platforms.</p></div>
                         <div><h3 className="text-xl font-semibold text-gray-900">Tourism, hospitality and lighting</h3><p className="mt-3 text-base leading-7 text-gray-600">International customer-facing platforms, CRM and business management.</p></div>
                         <div><h3 className="text-xl font-semibold text-gray-900">Government, insurance and nonprofit</h3><p className="mt-3 text-base leading-7 text-gray-600">Public housing enterprise applications, recruitment, agent management, training and outreach.</p></div>
+                        <div><h3 className="text-xl font-semibold text-gray-900">Business Intelligence and Data Analytics</h3><p className="mt-3 text-base leading-7 text-gray-600">Development of interactive analytics dashboards, consumer segmentation tools, geographic data visualization and data-driven business applications.</p></div>
                         <div><h3 className="text-xl font-semibold text-gray-900">Sports, digital ventures and AI</h3><p className="mt-3 text-base leading-7 text-gray-600">Event registration, player rotation, digital products and AI communication; healthcare experience includes clinic appointment booking.</p></div>
                     </div>
                 </div>
@@ -386,8 +387,8 @@ export default function Home() {
                     </h2>
                 
                     <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-600">
-                        I help businesses turn ideas, manual processes, and recurring
-                        problems into practical software.
+                        I help businesses understand requirements and turn ideas, manual processes, and recurring
+                        problems into practical software, from functional prototypes to working applications.
                     </p>
                 
                     <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-2">
@@ -407,18 +408,16 @@ export default function Home() {
                                 Custom Business Systems
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                Internal tools, CRM, recruitment, booking, dashboards, and
-                                other systems built around how a business actually works.
+                                Internal tools, CRM, recruitment, booking, business intelligence dashboards, data visualization and reporting, and other systems built around how a business actually works.
                             </p>
                         </div>
                 
                         <div>
                             <h3 className="text-xl font-semibold leading-8 tracking-tight text-gray-900">
-                                Digital Products and MVPs
+                                Proofs of Concept, MVPs and Digital Products
                             </h3>
                             <p className="mt-3 text-base leading-7 text-gray-600">
-                                Customer-facing web applications, subscription products,
-                                portals, and MVPs built from idea to working product.
+                                Proof-of-concept and minimum viable product (MVP) development to validate business ideas through functional prototypes, alongside customer-facing applications, subscription products and portals.
                             </p>
                         </div>
                 
